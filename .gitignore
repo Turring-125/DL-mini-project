@@ -24,8 +24,6 @@ task.md
 implementation_plan.md
 
 # Log and Output Files
-results.txt
-btc_prediction_plot.png
 *.log
 
 # OS Files
